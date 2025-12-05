@@ -67,9 +67,19 @@
 
 ## Setup
 
-1. **Start the Ollama Server:** Ensure Ollama is running in the background.
+1. **Start the Open WebUI Server:**
 
-2. **Start the MCP Server:**
+   ```bash
+   open-webui serve
+   ```
+   
+2. **Go to Settings> Tools > Add-ons, add connection, then enter: http://localhost:8000 in URL part, and save it.**
+
+   ```bash
+   open-webui serve
+   ```
+   
+3. **Start the MCP Server:**
 
    ```bash
    blender-mcp
@@ -87,7 +97,7 @@
    blender-mcp --host 127.0.0.1 --port 8001 --ollama-url http://localhost:11434 --ollama-model llama3.2
    ```
 
-3. **Start the Blender Add-on Server:**
+5. **Start the Blender Add-on Server:**
 
    - Open Blender and the 3D Viewport.
    - Press `N` to open the sidebar.
